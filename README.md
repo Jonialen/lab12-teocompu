@@ -1,3 +1,7 @@
+## Repositorio
+
+**Link:** https://github.com/Jonialen/lab12-teocompu.git
+
 ## Contenido del Repositorio
 
 - `Ejercicio1.hs` - Ordenar lista de diccionarios por key
